@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8">
+    <meta property="og:title" content="Ristorante Italiano">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ristorante Italiano</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="../../../../shared/fontawesome/css/fontawesome.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/brands.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/solid.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/regular.min.css" rel="stylesheet" />
+    <style>
+      @font-face {
+        font-family: 'AdwaitaSans-Regular';
+        src: url('../../../../shared/fonts/adwaita-sans/AdwaitaSans-Regular.ttf') format('truetype');
+      }
+
+      :root {
+          --color-black: #000;
+          --color-red: #f00;
+          --color-red-200: oklch(88.5% 0.062 18.334);
+          --color-slate-500: oklch(55.4% 0.046 257.417);
+          --color-gray-200: oklch(92.8% 0.006 264.531);
+
+          --spacing: 0.25rem;
+      }
+
+      .button {
+          background-color: inherit;
+          color: inherit;
+          padding: calc(var(--spacing) * 2);
+          border: 1px solid var(--color-black);
+          border-radius: var(--spacing);
+          transition: all;
+          transition-duration: 150ms;
+          opacity: 0.5;
+          cursor: default;
+      }
+    
+      .button.active {
+          cursor: pointer;
+          opacity: 1;
+      }
+
+      .button:hover {
+          background-color: var(--color-gray-200);
+      }
+
+      .button-danger {
+          border-color: 1px solid var(--color-red);
+          color: var(--color-red);
+      }
+
+      .button-danger:hover {
+          background-color: var(--color-red-200);
+      }
+    </style>
+  </head>
+  <body class="font-[AdwaitaSans-Regular] bg-gray-200">
+    <div class="mx-auto py-2 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-1 md:grid-cols-1 gap-4 flex items-stretch">
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="grid sm:grid-cols-1 md:grid-cols-1 gap-4 flex items-stretch">
+            <span class="text-2xl font-bold place-self-center">Ristorante Italiano</span>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="gap-4 flex flex-row items-center w-max mx-auto">
+            <a href="capa" class="button select-none text-center active"><i class="fa-solid fa-arrow-left"></i></a>
+            <a href="../../" class="button select-none text-center active"><i class="fa-regular fa-house"></i></a>
+            <a href="./" class="button select-none text-center active"><i class="fa-solid fa-bars"></i></a>
+            <a href="" class="button select-none text-center"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="mt-5 mb-10 p-3 gap-4 flex flex-col text-center items-center">
+            <span class="text-2xl font-bold place-self-start px-8 hidden">Capítulo 1</span>
+            <div class="content flex flex-col gap-4 text-left indent-16 md:indent-0">
+              <p>Antonio saiu em viagem e estava visitando um lugar que parecia muito Veneza.</p>
+              <p>As construções, os canais, as pontes, os barcos, tudo era assustadoramente familiar.</p>
+              <p>Andando pelas ruas que o lembravam da famosa cidade de sua terra natal, ele avistou um local com uma placa. Nela estava escrito: "Ristorante Italiano".</p>
+              <p>Ele entrou no restaurante, olhou todo o ambiente, não encontrou ninguém recepcionando e procurou uma mesa sozinho.</p>
+              <p>Depois de alguns minutos esperando, chegou à mesa uma garçonete chamada Mirabelle.</p>
+              <p>Ela parece preocupada ou cansada, talvez esteja tendo um dia difícil... pensou Antonio.</p>
+              <p>"Buongiorno. Posso vedere il menu, per favore?"</p>
+              <p>"Eh?", assustou-se Mirabelle. "Menu... Ok."</p>
+              <p>Mirabelle entregou o cardápio a Antonio.</p>
+              <p>Antonio passou um tempo olhando o cardápio, Mirabelle continuou ao lado o encarando o tempo todo.</p>
+              <p>"Mmh... Vorrei una bruschetta e un bicchiere di prosecco, per favore."</p>
+              <p>"...........................Pro seco?!", Mirabelle ficou pálida, como se estivesse vendo um fantasma.</p>
+              <p>"Sì."</p>
+              <p>Mirabelle fez uma expressão de pânico absoluto e travou enquanto tentava entender o pedido.</p>
+              <p>Talvez ela realmente esteja cansada, coitada... pensou Antonio.</p>
+              <p>"Ééééé...... Io no hablo italiaaano!", disse ela enquanto fazia o famoso gesto com a mão.</p>
+              <p>O óbvio havia finalmente sido revelado. Então, Antonio tentou simplificar.</p>
+              <p>".........Il vino..."</p>
+              <p>"Ahhhhh...... Ahhhhhhh............... Chefeeee!!! Ajuda aqui!", Mirabelle desistiu de pensar e pediu socorro.</p>
+              <p>Um homem com roupa de chef saiu da cozinha. O nome dele era Sergio.</p>
+              <p>"Que foi, Mirabelle?"</p>
+              <p>"Chefe, eu não consigo entender o pedido desse cliente."</p>
+              <p>Sergio olhou para Antonio, que estava com cara de tão perdido quanto um turista em país estrangeiro sem guia.</p>
+              <p>"Pois não, senhor?"</p>
+              <p>"Bruschetta. Il pane con aglio e pomodoro... E prosecco. Quel vino, conosci?"</p>
+              <p>"Gueh?", Sergio fez uma cara surpreendentemente complexa e olhou rapidamente para o lado. "Ei, Mirabelle. Traduz aí pra mim."</p>
+              <p>"Mas, Chefe, eu te chamei aqui já porque não entendi nada."</p>
+              <p>"Se me lembro bem, eu coloquei no anúncio que precisava pelo menos falar um pouquinho de italiano pra trabalhar aqui, não foi?"</p>
+              <p>"E ainda assim o senhor me contratou. E nem fez treinamento nenhum."</p>
+              <p>"......Porque eu achei que você já sabia."</p>
+              <p>"Eu não sei de nada, Chefe, quem sabe é o senhor."</p>
+              <p>"É... É isso mesmo...! Eu sei de tudo!"</p>
+              <p>Sergio, suando litros, juntou as duas mãos na tentativa de se acalmar, tentou manter um sorriso e voltou sua atenção a Antonio.</p>
+              <p>"Repete, por favor."</p>
+              <p>"Bruschetta. Pane. Aglio. Pomodoro... Prosecco. Vino."</p>
+              <p>"Ah! Assim fica mais facil!", Sergio se encheu de confiança e voltou para a cozinha.</p>
+              <p>"Gracias!", Mirabelle acenou com a cabeça e voltou para o balcão.</p>
+              <p>Algum tempo se passou, Antonio já estava com o rosto derretido de tanto esperar.</p>
+              <p>Então, Sergio finalmente saiu da cozinha e entregou o prato a Mirabelle.</p>
+              <p>Mirabelle se aproximou da mesa onde estava Antonio.</p>
+              <p>"Aqui está! Bon appétit!", disse ela enquanto colocava o prato em cima da mesa.</p>
+              <p>Antonio, imóvel, encarou a péssima montagem do prato com imensa incredulidade.</p>
+              <p>Enquanto ia passando gradualmente o susto da terrível apresentação, ele tentava racionalizar a composição do prato.</p>
+              <p>Era uma fatia crua de pão de forma, com alho picotado e espalhado por cima, acompanhada de uma garrafa de vinho seca.</p>
+              <p>Antonio fechou os olhos, fez uma cara de dor, respirou bem fundo e pôs para fora o que estava guardado no coração.</p>
+              <p>"Mamma mia!!!"</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="gap-4 flex flex-row items-center w-max mx-auto">
+            <a href="capa" class="button select-none text-center active"><i class="fa-solid fa-arrow-left"></i></a>
+            <a href="../../" class="button select-none text-center active"><i class="fa-regular fa-house"></i></a>
+            <a href="./" class="button select-none text-center active"><i class="fa-solid fa-bars"></i></a>
+            <a href="" class="button select-none text-center"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        </div>
+    </div>
+  </body>
+</html>
