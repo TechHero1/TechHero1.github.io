@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8">
+    <meta property="og:title" content="Sério, que ódio dessa história!!">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sério, que ódio dessa história!!</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="../../../../shared/fontawesome/css/fontawesome.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/brands.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/solid.min.css" rel="stylesheet" />
+    <link href="../../../../shared/fontawesome/css/regular.min.css" rel="stylesheet" />
+    <style>
+      @font-face {
+        font-family: 'AdwaitaSans-Regular';
+        src: url('../../../../shared/fonts/adwaita-sans/AdwaitaSans-Regular.ttf') format('truetype');
+      }
+
+      :root {
+          --color-black: #000;
+          --color-red: #f00;
+          --color-red-200: oklch(88.5% 0.062 18.334);
+          --color-slate-500: oklch(55.4% 0.046 257.417);
+          --color-gray-200: oklch(92.8% 0.006 264.531);
+
+          --spacing: 0.25rem;
+      }
+
+      .button {
+          background-color: inherit;
+          color: inherit;
+          padding: calc(var(--spacing) * 2);
+          border: 1px solid var(--color-black);
+          border-radius: var(--spacing);
+          transition: all;
+          transition-duration: 150ms;
+          opacity: 0.5;
+          cursor: default;
+      }
+    
+      .button.active {
+          cursor: pointer;
+          opacity: 1;
+      }
+
+      .button:hover {
+          background-color: var(--color-gray-200);
+      }
+
+      .button-danger {
+          border-color: 1px solid var(--color-red);
+          color: var(--color-red);
+      }
+
+      .button-danger:hover {
+          background-color: var(--color-red-200);
+      }
+
+      @font-face {
+        font-family: 'ComicRelief-Regular';
+        src: url('font/Comic_Relief/ComicRelief-Regular.ttf') format('truetype');
+      }
+
+      .text-shaking {
+        animation: skew-x-shaking 2s linear infinite alternate;
+        font-family: 'ComicRelief-Regular';
+      }
+
+      @keyframes skew-x-shaking {
+        0% { transform: skewX(-15deg); }
+        20% { transform: skewX(15deg); }
+        40% { transform: skewX(-15deg); }
+        60% { transform: skewX(15deg); }
+        80% { transform: skewX(-15deg); }
+        100% { transform: skewX(15deg); }
+      }
+
+      .text-tilt {
+        animation: tilt-n-move-shaking 2s linear infinite;
+        width: fit-content;
+      }
+
+      @keyframes tilt-n-move-shaking {
+        0% { transform: translate(0, 0) rotate(0deg); }
+        25% { transform: translate(5px, 5px) rotate(0.1deg); }
+        50% { transform: translate(0, 0) rotate(0deg); }
+        75% { transform: translate(-5px, 5px) rotate(-0.1deg); }
+        100% { transform: translate(0, 0) rotate(0deg); }
+      }
+    </style>
+  </head>
+  <body class="font-[AdwaitaSans-Regular] bg-gray-200">
+    <div class="mx-auto py-2 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-1 md:grid-cols-1 gap-4 flex items-stretch">
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="grid sm:grid-cols-1 md:grid-cols-1 gap-4 flex items-stretch">
+            <span class="text-2xl font-bold place-self-center">Sério, que ódio dessa história!!</span>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="gap-4 flex flex-row items-center w-max mx-auto">
+            <a href="capa" class="button select-none text-center active"><i class="fa-solid fa-arrow-left"></i></a>
+            <a href="../../" class="button select-none text-center active"><i class="fa-regular fa-house"></i></a>
+            <a href="./" class="button select-none text-center active"><i class="fa-solid fa-bars"></i></a>
+            <a href="posfacio" class="button select-none text-center active"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="mt-5 mb-10 p-3 gap-4 flex flex-col text-center items-center">
+            <span class="text-2xl font-bold place-self-start px-8 hidden">Capítulo 1</span>
+            <div class="content flex flex-col gap-4 text-left">
+              <p>Estava eu, sentada na minúscula caixinha de areia de 50 quilômetros cúbicos do parquinho quando eu me sentei e observei a areia em movimento quântico.</p>
+              <p>De repente, um garoto que estava muito perto de mim se aproximou de longe e disse que tinha dito que queria brincar comigo e com um garoto.</p>
+              <p>O garoto disse, me espere que eu vou trazer o garoto comigo pra brincar comigo e com a garota aqui.</p>
+              <p>Então, o garoto também se sentou e foi buscar o garoto que estava perto de mim e o trouxe acompanhado com o garoto, que estava em pé e se afastou e sentou-se do meu lado.</p>
+              <p>O garoto que estava acompanhando o garoto disse:</p>
+              <p>“Eu trouxe ele junto comigo, vamos brincar na areia!”</p>
+              <p>E eu acompanhei o garoto acompanhado pelo garoto na pequena caixa de areia pra observar a molhada sequidão das cataratas de Foz do Iguaçu, presentes ali na nossa frente.</p>
+              <p>Mas tinha um pequeno grande problema:</p>
+              <p>Apesar de estar lá, logo atrás das cataratas de areia da caixa, eu não estava lá.</p>
+              <p>O garoto estava, e o garoto que o acompanhava estava também, mas eu não estava lá.</p>
+              <p>Talvez eu estivesse em outro lugar, ou talvez eu nem existisse.</p>
+              <p>Mas se eu existo, eu estava de pé em outro lugar.</p>
+              <p>Então, pensando em tudo isso, saí de lá e entrei no banheiro.</p>
+              <p>Chegando ao lado de fora do banheiro, eu encontrei o garoto dizendo que tinha dito que queria entrar no banheiro.</p>
+              <p>Eu o acompanhei, e ambos saímos do banheiro, chegando ao lado de dentro.</p>
+              <p>Eu esperei o garoto chegar, já que ele estava atrasado, admirando as cataratas de Foz do Iguaçu.</p>
+              <p>Alguns minutos se passaram, e lá estava eu, atrasada, acabando de chegar e me desculpando pelo atraso.</p>
+              <p>Eu infelizmente me atrasei porque estava brincando com o garoto de montar castelinhos de areia dentro do banheiro.</p>
+              <p>O garoto, que estava de pé do meu lado, se levantou e veio pra perto de mim, com o objetivo de analisar o castelo de cataratas que eu construí na caixinha de areia do banheiro de Foz do Iguaçu.</p>
+              <p>Então, finalmente ouvimos uma buzina.</p>
+              <p>Quando entramos no banheiro e olhamos o céu, percebemos que vinha voando um ônibus espacial.</p>
+              <p>O motorista disse:</p>
+              <p>“Já está na hora, habitantes do planeta seco de Foz do Iguaçu, vamos conhecer o planeta de areia em caixa!”</p>
+              <p>Era um ônibus alienígena voador não identificado, nos convidando pra fazer uma invasão alienígena no planeta extraterrestre.</p>
+              <p>Os habitantes do planeta Foz do Iguaçu invadiram o planeta seco do planeta Terra, onde ficavam as cataratas de areia da caixa do banheiro.</p>
+              <p>A notícia se espalhou por todos os lados, com jornalistas de todos os jornais noticiando aterrorizadamente que o ônibus espacial não identificado foi identificado invadindo o atual ambiente Terrestre do sistema solar que conhecemos.</p>
+              <p>Eles diziam:</p>
+              <p>“O terrível inofensivo ônibus acabou de chegar em uma nova parada: o banheiro da Terra do Iguaçu!”</p>
+              <p>Eu e o garoto que estava acompanhando o garoto sentamos de medo e corremos levantados ao redor da caixa de alienígenas que invadiram a nossa brincadeira de acompanhar o garoto que ia brincar comigo e com o garoto acompanhado.</p>
+              <p>Eu saí de perto de mim, que nem sequer estava ali, e fui direto pra onde eu estava com o garoto, que também tinha acabado de chegar, saindo de onde estava anteriormente.</p>
+              <p>O garoto falou:</p>
+              <p>“Eu senti saudade! Há quanto tempo!”</p>
+              <p>Já faziam anos desde que me encontrei com ele pela última vez, quando éramos crianças, brincando com a caixa de ônibus espacial de um parquinho que ficava perto de um banheiro móvel.</p>
+              <p>Ele, agora um homem, se tornou motorista de ônibus espacial, assim como brincávamos na infância, em Foz do Iguaçu.</p>
+              <p>O homem que o acompanhava era um homem que estava responsável por salvar a sequidão da Terra do planeta dos garotos do banheiro extraterrestre.</p>
+              <p>Ele fazia isso de forma quântica, aplicando o conceito de múltiplas posições dentro da caixa da Terra de areia, estando no banheiro e em Foz do Iguaçu ao mesmo tempo.</p>
+              <p>O homem que me acompanhava decidiu entrar no ramo em um dia, há muitos anos, em que brincávamos de areia quântica da caixa que ficava no banheiro do ônibus.</p>
+              <p>Foi nessa época que descobrimos o que é estar e não estar em diferentes estados ao mesmo tempo, assim como agora conseguimos estar no ônibus espacial e na areia do planeta Terra simultaneamente dentro da caixa que fica fora do planeta Terra, se movendo junto com o ônibus espacial de Foz do Iguaçu.</p>
+              <p>O garoto me puxou pela mão e, juntos, caímos na areia em movimento que fluía logo acima de nós.</p>
+              <p>Ele se levantou e não se moveu, permanecendo sentado no lugar.</p>
+              <p>Eu fiz diferente, já que decidi entrar no banheiro no fim do fluxo espacial de areia do garoto.</p>
+              <p>E, no fim, foi um sucesso.</p>
+              <p>Eu já não existia mais.</p>
+              <p>Nem o garoto.</p>
+              <p>Nem o garoto que acompanhou o garoto por toda a infância.</p>
+              <p>Nesse momento, já não havia mais ninguém na caixa espacial do Iguaçu em cataratas quânticas.</p>
+              <p>E, assim, eu parei de estar.</p>
+              <p>Eu parei de ser.</p>
+              <p>Foi então que finalmente decidi me levantar e ir ao banheiro.</p>
+              <p>A minha mão acompanhando o garoto a porta abriu sozinha pela minha mão que não existia pra abri-la.</p>
+              <p>Eu abri a porta e saí pro lado de dentro do banheiro fora da caixa de areia dentro do banheiro fora do planeta Terra que andava em um ônibus espacial fora da Terra que foi invadida por alienígenas quânticos.</p>
+              <p>Foi aí que eu vi uma luz.</p>
+              <p>Eu era como luz, entrando e saindo ao mesmo tempo de vários pontos diferentes da caixa quântica, que abria as portas de areia do parquinho.</p>
+              <p>Uma luz quente que iluminava o Sol do planeta Terra.</p>
+              <p>Era o Sol o responsável por trocar a areia das cataratas do banheiro de Iguaçu, que acompanhava o garoto no ônibus espacial.</p>
+              <p>Era estranho porque eu não estava no escuro da abundância de luz porque eu era a luz da areia do banheiro quântico.</p>
+              <p>O garoto também era luz.</p>
+              <p>Mas o garoto era escuridão.</p>
+              <p>Porque não é possível existir luz sem o acompanhamento da escuridão.</p>
+              <p>Por isso o garoto me acompanhava.</p>
+              <p>E eu refletia claramente sobre isso.</p>
+              <p>Refletindo como um espelho quântico, que mostrava a minha própria inexistência dentro e fora da caixa do banheiro que eu pensava que estava.</p>
+              <p>Foi aí que eu me cansei do parquinho e saí, indo em direção à caixa de areia do parquinho.</p>
+              <p>Lá eu brinquei de construir as cataratas de Foz do Iguaçu com o garoto que me chamou pra que ele me acompanhasse com o garoto acompanhado.</p>
+              <p>Mas as cataratas eram sem graça, estão depois de demolir tudo, construímos uma areia de castelinho de 50 quilômetros quânticos que residiam dentro de um cubo mágico.</p>
+              <p>Cada face do cubo mágico possuía 10 cubinhos que reluziam em luzes coloridas de todas as cores ao mesmo tempo.</p>
+              <p>Animado com a nova possibilidade iluminada, o garoto que me acompanhava o garoto que não estava comigo, acompanhou o homem espacial que dirigia cataratas em um ônibus com luzes de areia.</p>
+              <p>O homem reclamou:</p>
+              <p>“Me dá ódio pensar tanto em cubos e caixas como as daquele banheiro do parquinho!”</p>
+              <p>O garoto concordou e eles viraram amigos, prometendo que um dia se juntariam novamente pra construir castelinhos quânticos no ônibus espacial da Terra.</p>
+              <p>Mas isso não aconteceu porque os alienígenas fizeram uma invasão global de 50 quilômetros em caixas de areia bem no meio do parquinho.</p>
+              <p>“Que ódio!!”, disse o homem que me acompanhava os alienígenas e veio junto com eles.</p>
+              <p>Eu não era alienígena, eu nem existia, eu só queria brincar com o garoto que me acompanhou.</p>
+              <p>Eu sou uma garota.</p>
+              <p>Uma garota que o garoto acompanhou o garoto comigo.</p>
+              <p>A garota que se sentou e pensou no ódio que sentia pela confusão seca da areia de Foz do Iguaçu.</p>
+              <p>Eu disse:</p>
+              <p>“Que ódio!!”, a garota disse.</p>
+              <p>O garoto respondeu:</p>
+              <p>“Lá vem o ônibus espacial!”</p>
+              <p>Mas a garota eu disse, irritada:</p>
+              <p>“Não quero mais saber! Vamos logo brincar na areia de construir areia!”</p>
+              <p>Mas o garoto que acompanhou o garoto esse tempo todo respondeu:</p>
+              <p>“Mas eu não quero construir areia! Eu quero construir castelinho!”</p>
+              <p>Eu respondeu:</p>
+              <p>“Que seja! Castelinho, areia, ônibus espacial... Tantos faz, desde que estejamos juntos com o garoto e brincando no banheiro de dor de cabeça!”</p>
+              <p>E foi aí que ela veio, de repente.</p>
+              <p>“Ai ai ai ai ai”, o garoto disse comigo.</p>
+              <p>“O que foi?”, eu afirmei.</p>
+              <p>O garoto acompanhado pelo garoto perguntou:</p>
+              <p>“Dor de cabeça!!”</p>
+              <p>“Por quê?”, eu disse do ônibus espacial.</p>
+              <p>O garoto que estava do outro lado da caixinha de areia saiu de perto de mim e foi pro banheiro, então disse:</p>
+              <p>“É o ódio!!”</p>
+              <p>Eu disse:</p>
+              <p>“Que ódio? Do homem do jornal espacial?”</p>
+              <p>“Não!”, ele respondeu quanticamente, “De tudo! Nada! Nada faz sentido!”</p>
+              <p>Eu comecei a pensar no que ele disse enquanto construía meu castelinho de banheiro com o garoto acompanhado o garoto.</p>
+              <p>No fim, cheguei a mesma conclusão que ele e fui ao banheiro, permanecendo imóvel ao lado da caixinha de areia do parquinho e perdendo meus sentidos.</p>
+              <p>Assim, finalmente parei de pensar por 50 quilômetros cúbicos, o que em métricas quânticas seria o mesmo de que pra sempre.</p>
+              <p>E, no fim, chegou o fim.</p>
+              <p>E eu finalizei com ódio.</p>
+              <p>Ódio do garoto acompanhando comigo.</p>
+              <p>Ódio do homem de areia cúbica.</p>
+              <p>Ódio do banheiro espacial minúsculo.</p>
+              <p>Ódio de Foz do Iguaçu do parquinho quântico.</p>
+              <p>Ódio dos alienígenas jornalistas da Terra.</p>
+              <p>E, finalmente, ódio de toda essa história sem sentido.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-md p-3 sm:p-5 bg-white shadow-md">
+          <div class="gap-4 flex flex-row items-center w-max mx-auto">
+            <a href="capa" class="button select-none text-center active"><i class="fa-solid fa-arrow-left"></i></a>
+            <a href="../../" class="button select-none text-center active"><i class="fa-regular fa-house"></i></a>
+            <a href="./" class="button select-none text-center active"><i class="fa-solid fa-bars"></i></a>
+            <a href="posfacio" class="button select-none text-center active"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        </div>
+    </div>
+  </body>
+</html>
