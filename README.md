@@ -14,10 +14,14 @@
 
 [Wplace Canvas Viewer](https://techhero1.github.io/wp-tools/canvas-viewer)
 
-[Danganronpa Dialogue Viewer](https://techhero1.github.io/dg-viewer)
-
 [Kick Log Viewer](https://techhero1.github.io/kick-log-viewer)
+
+[Danganronpa Dialogue Viewer](https://techhero1.github.io/dg-viewer)
 
 # Jogos
 
 [Like Clicker](https://techhero1.github.io/likeclicker)
+
+# Outros
+
+[Livros](https://techhero1.github.io/ler)
